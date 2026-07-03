@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>UBOS Statistics Portal</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<header>
+  <div class="topbar">
+    <span><b>NPHC 2024:</b> 45.9 Million Persons</span>
+    <nav>
+      <a href="#contact">Contact</a>
+      <a href="#opportunities">Procurements</a>
+      <a href="#stats">Glossary</a>
+    </nav>
+  </div>
+
+  <nav class="navbar">
+    <a class="brand" href="#" aria-label="UBOS home">
+      <span>UBOS</span>
+      <small>Statistics for Uganda</small>
+    </a>
+    <button id="menuBtn" aria-label="Open navigation">Menu</button>
+    <div id="navLinks">
+      <a href="#">Home</a>
+      <a href="#about">About Us</a>
+      <a href="#census">Census 2024</a>
+      <a href="#stats">Statistics</a>
+      <a href="#publications">Publications</a>
+      <a href="#portals">Data Portals</a>
+      <a href="#opportunities">Opportunities</a>
+    </div>
+  </nav>
+
+  <section class="hero">
+    <div class="hero-copy">
+      <p class="eyebrow">National Data Services</p>
+      <h1>Uganda Bureau of Statistics Data Portal</h1>
+      <p>Access census results, economic indicators, latest releases, reports, and national data services.</p>
+      <form id="searchForm">
+        <input id="searchInput" type="search" placeholder="Search UBOS website..." />
+        <button>Search</button>
+      </form>
+    </div>
+    <div class="hero-media">
+      <img src="https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?auto=format&fit=crop&w=1100&q=80" alt="Community data collection" />
+      <div class="hero-stat">
+        <b>45.9M</b>
+        <span>NPHC 2024 population count</span>
+      </div>
+    </div>
+  </section>
+</header>
+
+<main>
+  <section id="about" class="about-band">
+    <div>
+      <p class="eyebrow">About UBOS</p>
+      <h2>Reliable statistics for national planning</h2>
+      <p>UBOS coordinates official statistics across Uganda, turning surveys, censuses, and administrative data into evidence for public decisions.</p>
+    </div>
+    <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=900&q=80" alt="Data team working together" />
+  </section>
+
+  <section id="stats">
+    <div class="section-heading">
+      <p class="eyebrow">Latest Measures</p>
+      <h2>Core Economic & Statistical Indicators</h2>
+    </div>
+    <div class="cards">
+      <article class="metric-card"><span>Inflation</span><h3>3.7%</h3><p>CPI / Annual Inflation<br>June 2026</p></article>
+      <article class="metric-card"><span>Production</span><h3>126.74</h3><p>PPI - Manufacturing & Utilities<br>May 2026</p></article>
+      <article class="metric-card"><span>Housing</span><h3>119.64</h3><p>Residential Property Price Index<br>Q4 FY 2025/26</p></article>
+      <article class="metric-card"><span>Industry</span><h3>165.7</h3><p>Industrial Production Index<br>Q2 FY 2025/26</p></article>
+    </div>
+  </section>
+
+  <section id="publications">
+    <div class="section-heading split">
+      <div>
+        <p class="eyebrow">Publications</p>
+        <h2>Latest Statistical Releases</h2>
+      </div>
+      <p>Browse timely reports across prices, trade, production, and national accounts.</p>
+    </div>
+    <div class="filters">
+      <button data-filter="all">All</button>
+      <button data-filter="july">July 2026</button>
+      <button data-filter="june">June 2026</button>
+    </div>
+    <div class="releases">
+      <article class="release-card" data-month="july">
+        <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=700&q=80" alt="Economic data charts" />
+        <div><span>July 2026</span><h3>Key Economic Indicators</h3><p>141st Issue, Q3 2025-26.</p></div>
+      </article>
+      <article class="release-card" data-month="july">
+        <img src="https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?auto=format&fit=crop&w=700&q=80" alt="Manufacturing facility" />
+        <div><span>July 2026</span><h3>Producer Price Index</h3><p>Manufacturing & Utilities, May 2026.</p></div>
+      </article>
+      <article class="release-card" data-month="june">
+        <img src="https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=700&q=80" alt="Market produce baskets" />
+        <div><span>June 2026</span><h3>Consumer Price Index</h3><p>Annual inflation report, June 2026.</p></div>
+      </article>
+      <article class="release-card" data-month="june">
+        <img src="https://images.unsplash.com/photo-1520607162513-77705c0f0d4a?auto=format&fit=crop&w=700&q=80" alt="Business district" />
+        <div><span>June 2026</span><h3>Quarterly GDP</h3><p>Q3 2025/26 economic growth breakdown.</p></div>
+      </article>
+      <article class="release-card" data-month="june">
+        <img src="https://images.unsplash.com/photo-1494412574643-ff11b0a5c1c3?auto=format&fit=crop&w=700&q=80" alt="Shipping containers" />
+        <div><span>June 2026</span><h3>External Trade Statistics</h3><p>Export trends up to March 2026.</p></div>
+      </article>
+    </div>
+  </section>
+
+  <section id="census" class="green">
+    <div class="section-heading split">
+      <div>
+        <p class="eyebrow">Census 2024</p>
+        <h2>Visual Insights & Infographics</h2>
+      </div>
+      <p>Clear summaries for planners, researchers, media, and communities.</p>
+    </div>
+    <div class="image-grid">
+      <article>
+        <img src="https://images.unsplash.com/photo-1509099836639-18ba1795216d?auto=format&fit=crop&w=700&q=80" alt="Community gathering" />
+        <h3>Census Monographs</h3>
+        <p>OVC and Multidimensional Poverty Index volumes.</p>
+      </article>
+      <article>
+        <img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=700&q=80" alt="Students in classroom" />
+        <h3>Sector Surveys</h3>
+        <p>Education, aquaculture, labour market, and manpower surveys.</p>
+      </article>
+      <article>
+        <img src="https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&w=700&q=80" alt="Health research workspace" />
+        <h3>Health Studies</h3>
+        <p>Uganda Malaria Indicator Survey 2024/25.</p>
+      </article>
+    </div>
+  </section>
+
+  <section id="portals">
+    <div class="section-heading">
+      <p class="eyebrow">Digital Access</p>
+      <h2>Strategic Data Portals</h2>
+    </div>
+    <div class="portal-links">
+      <a href="#">Microdata Registry</a>
+      <a href="#">NSO Open Data</a>
+      <a href="#">National Summary Data Page</a>
+      <a href="#">Statistics Dissemination Portal</a>
+      <a href="#">UGStats Mobile App</a>
+    </div>
+  </section>
+
+  <section id="opportunities" class="feature-band">
+    <img src="https://images.unsplash.com/photo-1556761175-b413da4baf72?auto=format&fit=crop&w=1000&q=80" alt="Professional team reviewing reports" />
+    <div>
+      <p class="eyebrow">Work With UBOS</p>
+      <h2>Institutional Framework & Careers</h2>
+      <p>Quality statistics guidelines, certification framework, career notices, procurement updates, and targeted census information kits.</p>
+      <a class="cta" href="#contact">Contact the bureau</a>
+    </div>
+  </section>
+</main>
+
+<footer id="contact">
+  <h2>Contact UBOS</h2>
+  <p>Statistics House, Plot 9 Colville Street, P.O. Box 7186 Kampala.</p>
+  <p>Tel: +256-414-706000 | WhatsApp: +256-750-747-176 | Email: ubos@ubos.org</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
